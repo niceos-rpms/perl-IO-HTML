@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/IO-HTML"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND LicenseRef-Public-Domain"
+          }
+        }
+      ],
+      "name": "perl-IO-HTML",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-IO-HTML"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.004-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c05a43a5a1d6d3be18607c8b34af083488bb40a233c4e5397994de1f22a961fc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f7791086ff8ee746574c5005b940c8a78eae6ec39ae7e9af6d3ea374ac287d0f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-IO-HTML@1.004-1",
+      "type": "library",
+      "version": "1.004-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c87b2df59463bbf2c39596773dfb5c03bde0f7e1051af339f963f58c1cbd8bf5"
+        }
+      ],
+      "name": "IO-HTML-1.004.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/C/CJ/CJM/IO-HTML-1.004.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "IO-HTML-1.004.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b5102600d2f435b9252d0fec7af720b4de47a727806fdc85f278b425c71cf0b2"
+        }
+      ],
+      "name": "IO-HTML-1.004-Normalize-a-shebang.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-IO-HTML/raw/rawhide/f/IO-HTML-1.004-Normalize-a-shebang.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "IO-HTML-1.004-Normalize-a-shebang.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/IO-HTML"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND LicenseRef-Public-Domain"
+          }
+        }
+      ],
+      "name": "perl-IO-HTML",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-IO-HTML"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.004-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c05a43a5a1d6d3be18607c8b34af083488bb40a233c4e5397994de1f22a961fc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f7791086ff8ee746574c5005b940c8a78eae6ec39ae7e9af6d3ea374ac287d0f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-IO-HTML@1.004-1",
+      "type": "library",
+      "version": "1.004-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

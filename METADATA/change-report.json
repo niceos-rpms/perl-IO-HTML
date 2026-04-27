@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-IO-HTML",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.004-1",
+        "old": "1.004-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-IO-HTML",
+        "old": "perl-IO-HTML"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.004",
+        "old": "1.004"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "IO-HTML-1.004-Normalize-a-shebang.patch",
+        "IO-HTML-1.004.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "c05a43a5a1d6d3be18607c8b34af083488bb40a233c4e5397994de1f22a961fc",
+      "exists_in_core": true,
+      "new_sha256": "c05a43a5a1d6d3be18607c8b34af083488bb40a233c4e5397994de1f22a961fc",
+      "old_lock_sha256": "c05a43a5a1d6d3be18607c8b34af083488bb40a233c4e5397994de1f22a961fc"
+    },
+    "spec_file": "perl-IO-HTML.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-IO-HTML",
+  "run_id": "20260427T175349Z"
+}

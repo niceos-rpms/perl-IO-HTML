@@ -1,0 +1,123 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-io-html:perl-io-html:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Encode) >= 2.10",
+      "perl(Exporter) >= 5.57",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Temp)",
+      "perl(Scalar::Util)",
+      "perl(Test::More) >= 0.88",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Test::Harness)",
+      "perl-IO-HTML = 1.004-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-IO-HTML@1.004-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f7791086ff8ee746574c5005b940c8a78eae6ec39ae7e9af6d3ea374ac287d0f",
+  "metadata_format": 2,
+  "package_dir": "perl-IO-HTML",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-IO-HTML.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "IO-HTML-1.004.tar.gz",
+        "gost12": "3e52ccd885e910a9062cf6529eeeec5dfe325ead5855fc6cf92b0876e05fda06",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "IO-HTML-1.004.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/C/CJ/CJM/IO-HTML-1.004.tar.gz",
+        "sha256": "c87b2df59463bbf2c39596773dfb5c03bde0f7e1051af339f963f58c1cbd8bf5",
+        "size": 20927,
+        "token": "https://cpan.metacpan.org/authors/id/C/CJ/CJM/IO-HTML-1.004.tar.gz",
+        "wanted": "IO-HTML-1.004.tar.gz"
+      },
+      {
+        "dst_name": "IO-HTML-1.004-Normalize-a-shebang.patch",
+        "gost12": "94d348665d51cb1c393638a19b9e9bb597b971175758f256f0ddd268f7b08d59",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "IO-HTML-1.004-Normalize-a-shebang.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-IO-HTML/raw/rawhide/f/IO-HTML-1.004-Normalize-a-shebang.patch",
+        "sha256": "b5102600d2f435b9252d0fec7af720b4de47a727806fdc85f278b425c71cf0b2",
+        "size": 829,
+        "token": "https://src.fedoraproject.org/rpms/perl-IO-HTML/raw/rawhide/f/IO-HTML-1.004-Normalize-a-shebang.patch",
+        "wanted": "IO-HTML-1.004-Normalize-a-shebang.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.004-1",
+    "gost12": "26d809bbc58afd062e70a3b5c81ac11ba4a1a22aaae7b511f8043af00f04231a",
+    "license": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND LicenseRef-Public-Domain",
+    "name_tag": "perl-IO-HTML",
+    "preprocessed_sha256": "eb1e6382329680ad7d47409fe41e2835e18163d167062c76999a8d1b6de354d7",
+    "release": "1",
+    "sha256": "c05a43a5a1d6d3be18607c8b34af083488bb40a233c4e5397994de1f22a961fc",
+    "summary": "Открытие HTML с автоопределением кодировки / Open HTML files with automatic charset detection",
+    "url": "https://metacpan.org/release/IO-HTML",
+    "version": "1.004"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}
